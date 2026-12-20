@@ -10,6 +10,5 @@
   <h1 class="font-bold w-96 text-center">
     Войдите в свой аккаунт или зарегестрируйтесь !
   </h1>
-  <GoogleButton />
   <YandexButton />
 </section>
